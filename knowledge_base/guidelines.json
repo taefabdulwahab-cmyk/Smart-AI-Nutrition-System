@@ -31,6 +31,46 @@
       "guideline": "For a user reporting banana allergy, exclude banana from the recipe. Banana can cause allergic reactions, including in some people with latex-fruit cross-reactivity.",
       "source": "NHS UK",
       "url": "https://www.leedsth.nhs.uk/patients/resources/latex-allergy/"
+    },
+    {
+      "id": "diabetes_plate_method",
+      "category": "diabetes",
+      "keyword": "diabetes",
+      "guideline": "Use the Diabetes Plate as a flexible guide: aim for about half non-starchy vegetables, one quarter lean protein and one quarter carbohydrate-rich foods when suitable ingredients are available. Continue to respect the specified total carbohydrate limit.",
+      "source": "ADA",
+      "url": "https://diabetes.org/food-nutrition/eating-healthy"
+    },
+    {
+      "id": "diabetes_starch_portions",
+      "category": "diabetes",
+      "keyword": "diabetes",
+      "guideline": "Rice, pasta, potatoes, bulgur, lentils and chickpeas contribute carbohydrates. For recipe generation, account for their combined contribution and adjust portions of starch-rich ingredients rather than considering each ingredient independently. Prefer higher-fiber carbohydrate sources when available.",
+      "source": "ADA",
+      "url": "https://diabetes.org/food-nutrition/understanding-carbs/get-to-know-carbs"
+    },
+    {
+      "id": "diabetes_nonstarchy_vegetables",
+      "category": "diabetes",
+      "keyword": "diabetes",
+      "guideline": "Prefer available non-starchy vegetables such as cucumber, tomato, mushrooms and zucchini as part of a balanced meal. Choose options without added sugar or sodium where possible. Do not introduce ingredients that are unavailable or conflict with other dietary restrictions.",
+      "source": "ADA",
+      "url": "https://diabetes.org/food-nutrition/reading-food-labels/non-starchy-vegetables"
+    },
+    {
+      "id": "allergy_egg_label_uncertainty",
+      "category": "allergy",
+      "keyword": "egg",
+      "guideline": "Check the complete ingredient list and allergen information for egg. When egg content is uncertain, avoid the product unless reliable product-specific information is available. For recipe generation, do not assume that pasta, including spaghetti, farfalle or fusilli, is egg-free based only on its name or image; choose suitable available alternatives when its egg status is unknown.",
+      "source": "FDA",
+      "url": "https://www.fda.gov/consumers/consumer-updates/have-food-allergies-read-label"
+    },
+    {
+      "id": "allergy_egg_cross_contact",
+      "category": "allergy",
+      "keyword": "egg",
+      "guideline": "Egg allergy also requires attention to unintended allergen cross-contact. A missing precautionary allergen statement does not establish that cross-contact is absent. Avoid products with relevant egg warnings, and do not claim that a recipe is safe for egg allergy without sufficient ingredient information.",
+      "source": "FDA",
+      "url": "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies"
     }
   ]
 }
