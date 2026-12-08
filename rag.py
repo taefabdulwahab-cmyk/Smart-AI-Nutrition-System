@@ -21,10 +21,11 @@ def generate_rag_recipe(
     Nutritional validation is handled separately.
     """
 
-    guidelines = retrieve_guidelines(
+   guidelines = retrieve_guidelines(
         allergies,
         diabetes,
-        hypertension
+        hypertension,
+        ingredients=ingredients
     )
 
     return generate(
