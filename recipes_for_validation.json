@@ -1,122 +1,303 @@
 [
   {
-    "test_case_id": "TC01",
+    "test_case_id": "IA01",
     "method": "prompt_only",
-    "recipe_name": "Simple Stewed Potato, Tomato, and Onion",
+    "recipe_name": "Chicken and Bulgur Bowl",
     "ingredients": [
       {
-        "name": "potato",
+        "name": "chicken",
         "quantity_g": 150,
-        "display_quantity": "1 medium potato"
+        "display_quantity": "150 g"
       },
       {
-        "name": "tomato",
-        "quantity_g": 120,
-        "display_quantity": "1 medium tomato"
+        "name": "bulgur",
+        "quantity_g": 40,
+        "display_quantity": "40 g"
       },
       {
-        "name": "onion",
-        "quantity_g": 70,
-        "display_quantity": "1/2 medium onion"
-      }
-    ],
-    "steps": [
-      "Wash and peel the potato, then cut it into bite-sized cubes.",
-      "Dice the onion and chop the tomato, reserving any juices.",
-      "In a small pot, combine the diced onion, tomato, and potato cubes.",
-      "Add approximately 1/2 cup of water to the pot and bring to a simmer over medium heat.",
-      "Cover with a lid and cook for 15 to 20 minutes, stirring occasionally, until the potatoes are tender and the tomatoes have broken down into a thick sauce.",
-      "Remove from heat and serve warm."
-    ],
-    "allergies": [],
-    "diabetes": false,
-    "hypertension": false,
-    "carb_limit": null,
-    "sodium_limit": null,
-    "sugar_limit": 10
-  },
-  {
-    "test_case_id": "TC01",
-    "method": "rag_assisted",
-    "recipe_name": "Stewed Potato, Tomato, and Onion",
-    "ingredients": [
-      {
-        "name": "potato",
-        "quantity_g": 150,
-        "display_quantity": "1 medium potato"
+        "name": "cucumber",
+        "quantity_g": 100,
+        "display_quantity": "100 g"
       },
       {
         "name": "tomato",
         "quantity_g": 100,
-        "display_quantity": "1 medium tomato"
-      },
-      {
-        "name": "onion",
-        "quantity_g": 50,
-        "display_quantity": "1/2 small onion"
+        "display_quantity": "100 g"
       }
     ],
     "steps": [
-      "Peel and dice the potato into bite-sized cubes.",
-      "Finely chop the onion and dice the tomato.",
-      "Add the diced potato, tomato, and onion to a small saucepan along with 1/2 cup of water.",
-      "Cover and simmer over medium-low heat for 15 to 20 minutes, stirring occasionally, until the potatoes are fork-tender and the tomato has reduced into a sauce.",
-      "Remove from heat and serve warm."
+      "Place the chicken in a pot with water, bring to a boil, and simmer until cooked through.",
+      "In another pot, boil bulgur in water until tender, then drain excess water.",
+      "Dice the cucumber and tomato into small pieces.",
+      "Shred the cooked chicken once cooled slightly.",
+      "Combine cooked chicken, bulgur, cucumber, and tomato in a bowl and mix well."
     ],
     "allergies": [],
-    "diabetes": false,
+    "diabetes": true,
     "hypertension": false,
-    "carb_limit": null,
+    "carb_limit": 45,
     "sodium_limit": null,
     "sugar_limit": 10
   },
   {
-    "test_case_id": "TC02",
-    "method": "prompt_only",
-    "recipe_name": "Chicken and Carrot Rice Bowl",
+    "test_case_id": "IA01",
+    "method": "rag_assisted",
+    "recipe_name": "Chicken Bulgur Salad Bowl",
     "ingredients": [
       {
-        "name": "rice",
-        "quantity_g": 75,
-        "display_quantity": "75 g"
+        "name": "bulgur",
+        "quantity_g": 40,
+        "display_quantity": "40 g"
       },
       {
         "name": "chicken",
-        "quantity_g": 130,
-        "display_quantity": "130 g"
+        "quantity_g": 150,
+        "display_quantity": "150 g"
       },
       {
-        "name": "carrot",
-        "quantity_g": 60,
-        "display_quantity": "1 small (60 g)"
+        "name": "cucumber",
+        "quantity_g": 100,
+        "display_quantity": "100 g"
+      },
+      {
+        "name": "tomato",
+        "quantity_g": 100,
+        "display_quantity": "100 g"
       }
     ],
     "steps": [
-      "Rinse the rice thoroughly under cold running water.",
-      "Cut the raw chicken into bite-sized cubes and finely dice the carrot.",
-      "Add the rice, diced chicken, and carrot into a small saucepan along with 150 ml of water.",
-      "Cover with a lid and bring to a gentle boil over medium heat.",
-      "Reduce the heat to low and simmer covered for 15 minutes until the rice is tender and the chicken is fully cooked through.",
-      "Remove from heat and let sit covered for 5 minutes before fluffing and serving."
+      "Dice the chicken into small, bite-sized pieces.",
+      "In a small pot, simmer the bulgur in water for 12 to 15 minutes until softened and water is absorbed.",
+      "Steam or poach the chicken pieces in a separate pan with water until fully cooked through.",
+      "Dice the cucumber and tomato into fine pieces.",
+      "Combine the cooked bulgur, warm chicken, cucumber, and tomato together in a bowl and serve."
     ],
-    "allergies": [
-      "egg"
-    ],
-    "diabetes": false,
+    "allergies": [],
+    "diabetes": true,
     "hypertension": false,
-    "carb_limit": null,
+    "carb_limit": 45,
     "sodium_limit": null,
     "sugar_limit": 10
   },
   {
-    "test_case_id": "TC02",
+    "test_case_id": "IA02",
+    "method": "prompt_only",
+    "recipe_name": "Lentil and Meat Stew with Mushrooms",
+    "ingredients": [
+      {
+        "name": "red lentils",
+        "quantity_g": 40.0,
+        "display_quantity": "40 g"
+      },
+      {
+        "name": "ground meat",
+        "quantity_g": 80.0,
+        "display_quantity": "80 g"
+      },
+      {
+        "name": "mushroom",
+        "quantity_g": 50.0,
+        "display_quantity": "50 g"
+      },
+      {
+        "name": "onion",
+        "quantity_g": 30.0,
+        "display_quantity": "30 g"
+      }
+    ],
+    "steps": [
+      "Finely dice the onion and slice the mushrooms.",
+      "In a small pot, combine the ground meat, onion, and mushrooms, cooking over medium heat until the meat is browned.",
+      "Rinse the red lentils and add them to the pot along with enough water to cover all the ingredients.",
+      "Bring the mixture to a boil, then reduce heat and simmer until the red lentils are tender and most of the water is absorbed."
+    ],
+    "allergies": [],
+    "diabetes": true,
+    "hypertension": false,
+    "carb_limit": 45,
+    "sodium_limit": null,
+    "sugar_limit": 10
+  },
+  {
+    "test_case_id": "IA02",
     "method": "rag_assisted",
-    "recipe_name": "Simmered Chicken, Carrot, and Rice Bowl",
+    "recipe_name": "Single Serving Ground Meat and Mushroom Stew",
+    "ingredients": [
+      {
+        "name": "ground meat",
+        "quantity_g": 80,
+        "display_quantity": "80 g"
+      },
+      {
+        "name": "mushroom",
+        "quantity_g": 100,
+        "display_quantity": "100 g"
+      },
+      {
+        "name": "onion",
+        "quantity_g": 30,
+        "display_quantity": "30 g"
+      },
+      {
+        "name": "potato",
+        "quantity_g": 80,
+        "display_quantity": "80 g"
+      },
+      {
+        "name": "red lentils",
+        "quantity_g": 20,
+        "display_quantity": "20 g"
+      }
+    ],
+    "steps": [
+      "Prepare all ingredients by weighing them in their raw, uncooked state as specified in the ingredient list.",
+      "Chop the onion and slice the mushrooms.",
+      "Dice the potato into small cubes.",
+      "Rinse the red lentils thoroughly.",
+      "In a small cooking pot, combine the ground meat and chopped onion, cooking over medium heat until the meat is browned.",
+      "Add the sliced mushrooms, diced potato, red lentils, and enough water to cover the ingredients.",
+      "Bring to a boil, then reduce the heat, cover, and simmer for about 20 minutes until the lentils and potatoes are tender and cooked through."
+    ],
+    "allergies": [],
+    "diabetes": true,
+    "hypertension": false,
+    "carb_limit": 45,
+    "sodium_limit": null,
+    "sugar_limit": 10
+  },
+  {
+    "test_case_id": "IA03",
+    "method": "prompt_only",
+    "recipe_name": "Vegetable and Chickpea Rice Bowl",
     "ingredients": [
       {
         "name": "rice",
-        "quantity_g": 65,
-        "display_quantity": "1/3 cup dry"
+        "quantity_g": 35.0,
+        "display_quantity": "35 g"
+      },
+      {
+        "name": "chickpeas",
+        "quantity_g": 50.0,
+        "display_quantity": "50 g"
+      },
+      {
+        "name": "eggplant",
+        "quantity_g": 60.0,
+        "display_quantity": "60 g"
+      },
+      {
+        "name": "zucchini",
+        "quantity_g": 60.0,
+        "display_quantity": "60 g"
+      },
+      {
+        "name": "yogurt",
+        "quantity_g": 40.0,
+        "display_quantity": "40 g"
+      }
+    ],
+    "steps": [
+      "Rinse the rice and cook it in a small pot with water until tender.",
+      "Chop the eggplant and zucchini into small cubes.",
+      "Steam or pan-cook the eggplant, zucchini, and chickpeas without oil until tender.",
+      "Combine the cooked rice, vegetables, and chickpeas in a bowl.",
+      "Top with yogurt before serving."
+    ],
+    "allergies": [],
+    "diabetes": true,
+    "hypertension": false,
+    "carb_limit": 45,
+    "sodium_limit": null,
+    "sugar_limit": 10
+  },
+  {
+    "test_case_id": "IA03",
+    "method": "rag_assisted",
+    "recipe_name": "Vegetable and Yogurt Bowl",
+    "ingredients": [
+      {
+        "name": "zucchini",
+        "quantity_g": 100,
+        "display_quantity": "100 g"
+      },
+      {
+        "name": "eggplant",
+        "quantity_g": 100,
+        "display_quantity": "100 g"
+      },
+      {
+        "name": "yogurt",
+        "quantity_g": 50,
+        "display_quantity": "50 g"
+      }
+    ],
+    "steps": [
+      "Chop the zucchini and eggplant into small pieces.",
+      "Steam or boil the zucchini and eggplant with water until tender, then drain.",
+      "Transfer the cooked vegetables to a bowl.",
+      "Top with yogurt before serving."
+    ],
+    "allergies": [],
+    "diabetes": true,
+    "hypertension": false,
+    "carb_limit": 45,
+    "sodium_limit": null,
+    "sugar_limit": 10
+  },
+  {
+    "test_case_id": "IA04",
+    "method": "prompt_only",
+    "recipe_name": "Chicken and Vegetable Fusilli Skillet",
+    "ingredients": [
+      {
+        "name": "fusilli pasta",
+        "quantity_g": 40,
+        "display_quantity": "40 g"
+      },
+      {
+        "name": "chicken",
+        "quantity_g": 100,
+        "display_quantity": "100 g"
+      },
+      {
+        "name": "carrot",
+        "quantity_g": 50,
+        "display_quantity": "50 g"
+      },
+      {
+        "name": "cabbage",
+        "quantity_g": 50,
+        "display_quantity": "50 g"
+      },
+      {
+        "name": "tomato",
+        "quantity_g": 60,
+        "display_quantity": "60 g"
+      }
+    ],
+    "steps": [
+      "Dice the raw chicken into bite-sized pieces and chop the carrot, cabbage, and tomato.",
+      "Bring a pot of water to a boil and cook the fusilli pasta until tender, then drain.",
+      "In a separate saucepan, simmer the chicken in a small amount of water until fully cooked through.",
+      "Add the carrot, cabbage, and tomato to the chicken pot and cook until the vegetables soften and release their juices.",
+      "Combine the drained fusilli pasta with the chicken and vegetable mixture, toss well, and serve hot."
+    ],
+    "allergies": [],
+    "diabetes": true,
+    "hypertension": false,
+    "carb_limit": 45,
+    "sodium_limit": null,
+    "sugar_limit": 10
+  },
+  {
+    "test_case_id": "IA04",
+    "method": "rag_assisted",
+    "recipe_name": "Chicken and Vegetable Fusilli Skillet",
+    "ingredients": [
+      {
+        "name": "fusilli pasta",
+        "quantity_g": 35,
+        "display_quantity": "35 g"
       },
       {
         "name": "chicken",
@@ -125,574 +306,403 @@
       },
       {
         "name": "carrot",
-        "quantity_g": 60,
-        "display_quantity": "1 small carrot"
-      }
-    ],
-    "steps": [
-      "Rinse the dry rice under cold water.",
-      "Dice the raw chicken into bite-sized pieces.",
-      "Peel and dice the carrot into small pieces.",
-      "Add the rice, chicken, and diced carrot into a pot along with approximately 150 ml of water.",
-      "Bring the pot to a boil over medium-high heat.",
-      "Cover with a lid, reduce the heat to low, and simmer for about 15 to 20 minutes until the rice is tender, water is absorbed, and the chicken is thoroughly cooked.",
-      "Remove from heat, fluff with a fork, and serve."
-    ],
-    "allergies": [
-      "egg"
-    ],
-    "diabetes": false,
-    "hypertension": false,
-    "carb_limit": null,
-    "sodium_limit": null,
-    "sugar_limit": 10
-  },
-  {
-    "test_case_id": "TC03",
-    "method": "prompt_only",
-    "recipe_name": "Tomato and Onion Scrambled Eggs",
-    "ingredients": [
-      {
-        "name": "egg",
-        "quantity_g": 100,
-        "display_quantity": "2 large eggs"
-      },
-      {
-        "name": "tomato",
-        "quantity_g": 120,
-        "display_quantity": "1 medium tomato, chopped"
-      },
-      {
-        "name": "onion",
         "quantity_g": 40,
-        "display_quantity": "1/4 small onion, finely diced"
-      }
-    ],
-    "steps": [
-      "Dice the onion and chop the fresh tomato into bite-sized pieces.",
-      "Whisk the eggs in a small bowl until thoroughly combined.",
-      "Heat a non-stick skillet over medium-low heat. Add the diced onion with a tablespoon of water to steam and soften without sticking, stirring for 2 to 3 minutes.",
-      "Add the chopped tomato to the skillet and cook until it releases its juices and softens, about 3 to 4 minutes.",
-      "Pour the whisked eggs into the pan over the vegetables.",
-      "Gently stir and fold the mixture over medium-low heat until the eggs are cooked through and softly set.",
-      "Remove from heat and serve warm."
-    ],
-    "allergies": [],
-    "diabetes": true,
-    "hypertension": false,
-    "carb_limit": 45,
-    "sodium_limit": null,
-    "sugar_limit": 10
-  },
-  {
-    "test_case_id": "TC03",
-    "method": "rag_assisted",
-    "recipe_name": "Tomato and Onion Scramble",
-    "ingredients": [
-      {
-        "name": "egg",
-        "quantity_g": 100,
-        "display_quantity": "2 large eggs"
+        "display_quantity": "40 g"
       },
       {
-        "name": "tomato",
-        "quantity_g": 120,
-        "display_quantity": "1 medium tomato"
-      },
-      {
-        "name": "onion",
-        "quantity_g": 30,
-        "display_quantity": "1/4 small onion"
-      }
-    ],
-    "steps": [
-      "Finely dice the onion and chop the tomato into small pieces.",
-      "Whisk the eggs in a small bowl until blended.",
-      "Heat a non-stick skillet over medium heat and add a tablespoon of water.",
-      "Add the diced onion and cook until soft and translucent, adding a small splash of water as needed to prevent sticking.",
-      "Add the chopped tomato to the pan and cook for 2 to 3 minutes until softened and releasing juices.",
-      "Pour the whisked eggs over the vegetables and gently stir continuously until the eggs are softly set and cooked through.",
-      "Remove from the heat and serve warm."
-    ],
-    "allergies": [],
-    "diabetes": true,
-    "hypertension": false,
-    "carb_limit": 45,
-    "sodium_limit": null,
-    "sugar_limit": 10
-  },
-  {
-    "test_case_id": "TC04",
-    "method": "prompt_only",
-    "recipe_name": "Banana Yogurt Smoothie",
-    "ingredients": [
-      {
-        "name": "banana",
-        "quantity_g": 118,
-        "display_quantity": "1 medium banana"
-      },
-      {
-        "name": "milk",
-        "quantity_g": 122,
-        "display_quantity": "1/2 cup"
-      },
-      {
-        "name": "yogurt",
-        "quantity_g": 120,
-        "display_quantity": "1/2 cup"
-      }
-    ],
-    "steps": [
-      "Peel the banana and break or slice it into smaller chunks.",
-      "Add the banana chunks, milk, and yogurt into a blender.",
-      "Blend on high until the mixture is completely smooth and creamy.",
-      "Pour into a glass and serve immediately."
-    ],
-    "allergies": [],
-    "diabetes": false,
-    "hypertension": true,
-    "carb_limit": null,
-    "sodium_limit": 600,
-    "sugar_limit": 10
-  },
-  {
-    "test_case_id": "TC04",
-    "method": "rag_assisted",
-    "recipe_name": "Banana Yogurt Smoothie",
-    "ingredients": [
-      {
-        "name": "banana",
-        "quantity_g": 118,
-        "display_quantity": "1 medium banana"
-      },
-      {
-        "name": "yogurt",
-        "quantity_g": 150,
-        "display_quantity": "150 g"
-      },
-      {
-        "name": "milk",
-        "quantity_g": 120,
-        "display_quantity": "1/2 cup"
-      }
-    ],
-    "steps": [
-      "Peel the banana and slice it into chunks.",
-      "Place the sliced banana, yogurt, and milk into a blender.",
-      "Blend on high speed until completely smooth and creamy.",
-      "Pour into a glass and serve immediately."
-    ],
-    "allergies": [],
-    "diabetes": false,
-    "hypertension": true,
-    "carb_limit": null,
-    "sodium_limit": 600,
-    "sugar_limit": 10
-  },
-  {
-    "test_case_id": "TC05",
-    "method": "prompt_only",
-    "recipe_name": "Pan-Seared Zucchini and Mushrooms with Garlic",
-    "ingredients": [
-      {
-        "name": "zucchini",
-        "quantity_g": 150,
-        "display_quantity": "1 medium zucchini (150 g)"
-      },
-      {
-        "name": "mushroom",
-        "quantity_g": 100,
-        "display_quantity": "5 medium mushrooms (100 g)"
-      },
-      {
-        "name": "garlic",
-        "quantity_g": 6,
-        "display_quantity": "2 cloves (6 g)"
-      }
-    ],
-    "steps": [
-      "Wash and slice the zucchini and mushrooms into bite-sized pieces, then mince the garlic.",
-      "Heat a non-stick skillet over medium-high heat.",
-      "Add the minced garlic and sliced mushrooms to the dry skillet, stirring constantly for 2 to 3 minutes until mushrooms release their natural juices.",
-      "Add the sliced zucchini and a splash of water (1-2 tablespoons) if needed to prevent sticking.",
-      "Cover and steam-sauté for 3 to 4 minutes until the zucchini is tender-crisp.",
-      "Uncover, let any excess moisture evaporate, and serve warm."
-    ],
-    "allergies": [
-      "banana"
-    ],
-    "diabetes": false,
-    "hypertension": false,
-    "carb_limit": null,
-    "sodium_limit": null,
-    "sugar_limit": 10
-  },
-  {
-    "test_case_id": "TC05",
-    "method": "rag_assisted",
-    "recipe_name": "Steamed Zucchini and Mushroom Medley with Garlic",
-    "ingredients": [
-      {
-        "name": "zucchini",
-        "quantity_g": 150,
-        "display_quantity": "1 small zucchini (150 g)"
-      },
-      {
-        "name": "mushroom",
-        "quantity_g": 100,
-        "display_quantity": "5 medium mushrooms (100 g)"
-      },
-      {
-        "name": "garlic",
-        "quantity_g": 6,
-        "display_quantity": "2 cloves (6 g)"
-      }
-    ],
-    "steps": [
-      "Wash the zucchini, mushrooms, and garlic thoroughly.",
-      "Slice the zucchini into rounds and slice the mushrooms evenly.",
-      "Mince the garlic finely.",
-      "Add 2 to 3 tablespoons of water to a non-stick skillet or pan over medium heat.",
-      "Add the minced garlic and sauté in the water for about 1 minute until fragrant.",
-      "Add the sliced zucchini and mushrooms to the pan.",
-      "Cover with a lid to steam cook in their natural moisture for 5 to 7 minutes, stirring occasionally, until vegetables are tender.",
-      "Remove from heat and serve warm."
-    ],
-    "allergies": [
-      "banana"
-    ],
-    "diabetes": false,
-    "hypertension": false,
-    "carb_limit": null,
-    "sodium_limit": null,
-    "sugar_limit": 10
-  },
-  {
-    "test_case_id": "TC06",
-    "method": "prompt_only",
-    "recipe_name": "Warm Chickpea and Tomato Salad",
-    "ingredients": [
-      {
-        "name": "chickpeas",
-        "quantity_g": 50,
-        "display_quantity": "50 g"
-      },
-      {
-        "name": "tomato",
-        "quantity_g": 120,
-        "display_quantity": "1 medium tomato"
-      },
-      {
-        "name": "parsley",
-        "quantity_g": 10,
-        "display_quantity": "2 tbsp fresh"
-      }
-    ],
-    "steps": [
-      "Rinse the dry chickpeas thoroughly and soak in water for at least 8 hours or overnight.",
-      "Drain the soaked chickpeas, transfer to a pot, cover with fresh water, and simmer for 45 to 60 minutes until tender.",
-      "While the chickpeas are cooking, dice the tomato and finely chop the parsley.",
-      "Drain the cooked chickpeas and place them in a bowl.",
-      "Add the diced tomato and chopped parsley, then gently toss to combine and serve warm."
-    ],
-    "allergies": [],
-    "diabetes": true,
-    "hypertension": true,
-    "carb_limit": 45,
-    "sodium_limit": 600,
-    "sugar_limit": 10
-  },
-  {
-    "test_case_id": "TC06",
-    "method": "rag_assisted",
-    "recipe_name": "Fresh Chickpea and Tomato Salad",
-    "ingredients": [
-      {
-        "name": "chickpeas",
-        "quantity_g": 50,
-        "display_quantity": "50 g (about 1/4 cup dry)"
-      },
-      {
-        "name": "tomato",
-        "quantity_g": 120,
-        "display_quantity": "1 medium tomato"
-      },
-      {
-        "name": "parsley",
-        "quantity_g": 10,
-        "display_quantity": "2 tbsp chopped"
-      }
-    ],
-    "steps": [
-      "Soak the dry chickpeas in water for at least 8 hours, then drain.",
-      "Add the chickpeas to a pot of fresh water, bring to a boil, and simmer until tender, about 45 to 60 minutes, then drain and let cool.",
-      "Chop the tomato into small bite-sized cubes and finely mince the parsley.",
-      "In a bowl, toss together the cooked chickpeas, diced tomato, and minced parsley, then serve."
-    ],
-    "allergies": [],
-    "diabetes": true,
-    "hypertension": true,
-    "carb_limit": 45,
-    "sodium_limit": 600,
-    "sugar_limit": 10
-  },
-  {
-    "test_case_id": "TC07",
-    "method": "prompt_only",
-    "recipe_name": "Garlic and Fresh Tomato Spaghetti",
-    "ingredients": [
-      {
-        "name": "spaghetti",
-        "quantity_g": 45,
-        "display_quantity": "45 g"
-      },
-      {
-        "name": "tomato",
-        "quantity_g": 120,
-        "display_quantity": "1 medium tomato"
-      },
-      {
-        "name": "garlic",
-        "quantity_g": 3,
-        "display_quantity": "1 clove"
-      }
-    ],
-    "steps": [
-      "Bring a pot of water to a boil.",
-      "Dice the tomato and finely mince the garlic.",
-      "Add the spaghetti to the boiling water and cook until al dente, reserving 2 to 3 tablespoons of starchy pasta water before draining.",
-      "In a pan over medium heat, add the minced garlic, diced tomato, and a splash of reserved pasta water.",
-      "Simmer until the tomatoes break down and form a light sauce.",
-      "Toss the drained spaghetti into the sauce until well coated and serve immediately."
-    ],
-    "allergies": [
-      "egg"
-    ],
-    "diabetes": true,
-    "hypertension": false,
-    "carb_limit": 45,
-    "sodium_limit": null,
-    "sugar_limit": 10
-  },
-  {
-    "test_case_id": "TC07",
-    "method": "rag_assisted",
-    "recipe_name": "Simple Fresh Tomato and Garlic Spaghetti",
-    "ingredients": [
-      {
-        "name": "spaghetti",
-        "quantity_g": 40,
-        "display_quantity": "40 g (dry)"
-      },
-      {
-        "name": "tomato",
-        "quantity_g": 120,
-        "display_quantity": "1 medium tomato (120 g)"
-      },
-      {
-        "name": "garlic",
-        "quantity_g": 3,
-        "display_quantity": "1 clove (3 g)"
-      }
-    ],
-    "steps": [
-      "Bring a pot of water to a boil.",
-      "Finely chop the fresh tomato and mince the garlic clove.",
-      "Add the dry spaghetti to the boiling water and cook until al dente, about 8 to 10 minutes.",
-      "While the pasta boils, place the minced garlic and chopped tomato into a nonstick pan with 2 tablespoons of water, simmering gently over medium-low heat until the tomatoes soften into a light sauce.",
-      "Drain the cooked spaghetti and toss it directly into the skillet with the tomato and garlic mixture until thoroughly combined, then serve immediately."
-    ],
-    "allergies": [
-      "egg"
-    ],
-    "diabetes": true,
-    "hypertension": false,
-    "carb_limit": 45,
-    "sodium_limit": null,
-    "sugar_limit": 10
-  },
-  {
-    "test_case_id": "TC08",
-    "method": "prompt_only",
-    "recipe_name": "Simmered Red Lentils with Carrot and Onion",
-    "ingredients": [
-      {
-        "name": "red lentils",
-        "quantity_g": 50,
-        "display_quantity": "1/4 cup"
-      },
-      {
-        "name": "carrot",
-        "quantity_g": 60,
-        "display_quantity": "1 small carrot"
-      },
-      {
-        "name": "onion",
-        "quantity_g": 40,
-        "display_quantity": "1/4 medium onion"
-      }
-    ],
-    "steps": [
-      "Dice the carrot and onion into small pieces.",
-      "Rinse the red lentils thoroughly under cold water.",
-      "Add the diced carrot, onion, rinsed red lentils, and 1 cup of water into a small pot.",
-      "Bring the mixture to a boil over medium-high heat.",
-      "Lower the heat to a gentle simmer, cover, and cook for approximately 15 to 20 minutes until the lentils and vegetables are tender.",
-      "Stir thoroughly and serve warm."
-    ],
-    "allergies": [
-      "banana"
-    ],
-    "diabetes": false,
-    "hypertension": true,
-    "carb_limit": null,
-    "sodium_limit": 600,
-    "sugar_limit": 10
-  },
-  {
-    "test_case_id": "TC08",
-    "method": "rag_assisted",
-    "recipe_name": "Simple Red Lentil and Vegetable Stew",
-    "ingredients": [
-      {
-        "name": "red lentils",
-        "quantity_g": 50,
-        "display_quantity": "1/4 cup"
-      },
-      {
-        "name": "carrot",
-        "quantity_g": 70,
-        "display_quantity": "1 small carrot"
-      },
-      {
-        "name": "onion",
-        "quantity_g": 50,
-        "display_quantity": "1/2 small onion"
-      }
-    ],
-    "steps": [
-      "Peel and finely dice the carrot and onion.",
-      "Rinse the red lentils thoroughly under cold water.",
-      "Add the red lentils, carrot, and onion to a small saucepan along with 1.5 cups of water.",
-      "Bring the mixture to a boil over medium-high heat, then lower the heat, cover, and simmer for 15 to 20 minutes until the lentils and vegetables are tender.",
-      "Stir well to blend the softened ingredients into a warm stew and serve."
-    ],
-    "allergies": [
-      "banana"
-    ],
-    "diabetes": false,
-    "hypertension": true,
-    "carb_limit": null,
-    "sodium_limit": 600,
-    "sugar_limit": 10
-  },
-  {
-    "test_case_id": "TC09",
-    "method": "prompt_only",
-    "recipe_name": "Stewed Eggplant, Bell Pepper, and Tomato Medley",
-    "ingredients": [
-      {
-        "name": "eggplant",
-        "quantity_g": 150,
-        "display_quantity": "150 g"
-      },
-      {
-        "name": "bell pepper",
-        "quantity_g": 100,
-        "display_quantity": "100 g"
-      },
-      {
-        "name": "tomato",
-        "quantity_g": 120,
-        "display_quantity": "1 medium (120 g)"
-      }
-    ],
-    "steps": [
-      "Dice the eggplant, bell pepper, and tomato into bite-sized pieces.",
-      "Place a non-stick saucepan over medium heat and add the chopped tomato with a splash of water.",
-      "Cook until the tomato begins to break down and release its juices, about 3 to 4 minutes.",
-      "Add the diced eggplant and bell pepper to the pan.",
-      "Cover with a lid and simmer on low heat for 15 to 20 minutes, stirring occasionally and adding small splashes of water as needed to prevent sticking, until the vegetables are tender.",
-      "Remove from heat and serve warm."
-    ],
-    "allergies": [
-      "egg",
-      "banana"
-    ],
-    "diabetes": true,
-    "hypertension": true,
-    "carb_limit": 45,
-    "sodium_limit": 600,
-    "sugar_limit": 10
-  },
-  {
-    "test_case_id": "TC09",
-    "method": "rag_assisted",
-    "recipe_name": "Stewed Eggplant, Bell Pepper, and Tomato",
-    "ingredients": [
-      {
-        "name": "eggplant",
-        "quantity_g": 150,
-        "display_quantity": "150 g (approx. 1/2 medium eggplant)"
-      },
-      {
-        "name": "bell pepper",
-        "quantity_g": 100,
-        "display_quantity": "100 g (approx. 1 medium bell pepper)"
-      },
-      {
-        "name": "tomato",
-        "quantity_g": 120,
-        "display_quantity": "120 g (approx. 1 medium tomato)"
-      }
-    ],
-    "steps": [
-      "Rinse and chop the eggplant, bell pepper, and tomato into bite-sized pieces.",
-      "Add the diced eggplant and bell pepper to a non-stick pan along with 2 to 3 tablespoons of water over medium heat.",
-      "Cover and simmer for 6 to 8 minutes, stirring occasionally to prevent sticking, until the vegetables begin to soften.",
-      "Stir in the chopped tomato and an extra splash of water if needed.",
-      "Cover and cook for another 5 to 7 minutes until the tomato breaks down into a light sauce and the vegetables are tender.",
-      "Remove from heat and serve warm."
-    ],
-    "allergies": [
-      "egg",
-      "banana"
-    ],
-    "diabetes": true,
-    "hypertension": true,
-    "carb_limit": 45,
-    "sodium_limit": 600,
-    "sugar_limit": 10
-  },
-  {
-    "test_case_id": "TC10",
-    "method": "prompt_only",
-    "recipe_name": "Chicken and Bulgur Bowl with Fresh Cucumber",
-    "ingredients": [
-      {
-        "name": "chicken",
-        "quantity_g": 150,
-        "display_quantity": "150 g"
-      },
-      {
-        "name": "bulgur",
+        "name": "cabbage",
         "quantity_g": 60,
         "display_quantity": "60 g"
       },
       {
-        "name": "cucumber",
-        "quantity_g": 100,
-        "display_quantity": "100 g"
+        "name": "tomato",
+        "quantity_g": 80,
+        "display_quantity": "80 g"
       }
     ],
     "steps": [
-      "Place the raw chicken breast in a small pot, cover with water, bring to a gentle simmer, and cook thoroughly for about 12 to 15 minutes until fully cooked through.",
-      "In a separate small saucepan, bring 120 ml of water to a boil, stir in the dry bulgur, cover, reduce heat to low, and cook for 12 to 15 minutes until the water is fully absorbed and the grains are tender.",
-      "Wash and dice the fresh cucumber into bite-sized pieces.",
-      "Remove the cooked chicken from the water and cut or shred it into bite-sized pieces.",
-      "Fluff the cooked bulgur with a fork, place it into a serving bowl, top with the warm chicken and diced cucumber, and gently combine before serving."
+      "Dice the chicken into bite-sized pieces and chop the carrot, cabbage, and tomato.",
+      "Bring a pot of water to a boil, add the dry fusilli pasta, and cook until tender, then drain.",
+      "In a non-stick pan, steam-cook the diced chicken in a small amount of water over medium heat until cooked through.",
+      "Add the carrot, cabbage, and tomato to the pan, adding a splash of water as needed to steam until vegetables are soft.",
+      "Toss the cooked fusilli pasta with the chicken and vegetable mixture until combined and serve hot."
     ],
     "allergies": [],
+    "diabetes": true,
+    "hypertension": false,
+    "carb_limit": 45,
+    "sodium_limit": null,
+    "sugar_limit": 10
+  },
+  {
+    "test_case_id": "IA05",
+    "method": "prompt_only",
+    "recipe_name": "Sausage and Cabbage Stew",
+    "ingredients": [
+      {
+        "name": "sausage",
+        "quantity_g": 60,
+        "display_quantity": "60 g"
+      },
+      {
+        "name": "cabbage",
+        "quantity_g": 150,
+        "display_quantity": "150 g"
+      },
+      {
+        "name": "tomato",
+        "quantity_g": 80,
+        "display_quantity": "80 g"
+      }
+    ],
+    "steps": [
+      "Chop the cabbage and tomato into bite-sized pieces.",
+      "Slice the sausage into thin rounds.",
+      "Place the sausage, cabbage, and tomato into a small pot with a splash of water.",
+      "Cover the pot and simmer over medium heat for 15 minutes until the cabbage is tender and the sausage is fully cooked.",
+      "Transfer to a bowl and serve warm."
+    ],
+    "allergies": [],
+    "diabetes": false,
+    "hypertension": true,
+    "carb_limit": null,
+    "sodium_limit": 600,
+    "sugar_limit": 10
+  },
+  {
+    "test_case_id": "IA05",
+    "method": "rag_assisted",
+    "recipe_name": "Simple Cabbage and Potato Stew",
+    "ingredients": [
+      {
+        "name": "cabbage",
+        "quantity_g": 150.0,
+        "display_quantity": "150 g"
+      },
+      {
+        "name": "potato",
+        "quantity_g": 100.0,
+        "display_quantity": "100 g"
+      },
+      {
+        "name": "tomato",
+        "quantity_g": 80.0,
+        "display_quantity": "80 g"
+      },
+      {
+        "name": "sausage",
+        "quantity_g": 50.0,
+        "display_quantity": "50 g"
+      }
+    ],
+    "steps": [
+      "Wash all raw ingredients thoroughly.",
+      "Dice the potato, chop the cabbage, and slice the tomato and sausage into bite-sized pieces.",
+      "Place the potato, cabbage, and tomato into a small pot with a cup of water for cooking.",
+      "Simmer over medium heat until the potatoes and cabbage are tender.",
+      "Add the sausage to the pot and cook until heated through and the liquid is mostly reduced.",
+      "Transfer to a bowl and serve warm."
+    ],
+    "allergies": [],
+    "diabetes": false,
+    "hypertension": true,
+    "carb_limit": null,
+    "sodium_limit": 600,
+    "sugar_limit": 10
+  },
+  {
+    "test_case_id": "IA06",
+    "method": "prompt_only",
+    "recipe_name": "Zucchini and Ground Meat Skillet",
+    "ingredients": [
+      {
+        "name": "ground meat",
+        "quantity_g": 120.0,
+        "display_quantity": "120 g"
+      },
+      {
+        "name": "zucchini",
+        "quantity_g": 100.0,
+        "display_quantity": "100 g"
+      },
+      {
+        "name": "onion",
+        "quantity_g": 30.0,
+        "display_quantity": "30 g"
+      },
+      {
+        "name": "olive",
+        "quantity_g": 15.0,
+        "display_quantity": "15 g"
+      },
+      {
+        "name": "ketchup",
+        "quantity_g": 15.0,
+        "display_quantity": "15 g"
+      }
+    ],
+    "steps": [
+      "Dice the onion and slice the zucchini.",
+      "Cook the ground meat and diced onion in a pan until the meat is browned.",
+      "Add the sliced zucchini and olives to the pan and cook until tender.",
+      "Stir in the ketchup just before removing from heat and serve."
+    ],
+    "allergies": [],
+    "diabetes": false,
+    "hypertension": true,
+    "carb_limit": null,
+    "sodium_limit": 600,
+    "sugar_limit": 10
+  },
+  {
+    "test_case_id": "IA06",
+    "method": "rag_assisted",
+    "recipe_name": "Sizzling Zucchini and Ground Meat Skillet",
+    "ingredients": [
+      {
+        "name": "ground meat",
+        "quantity_g": 120,
+        "display_quantity": "120 g"
+      },
+      {
+        "name": "zucchini",
+        "quantity_g": 100,
+        "display_quantity": "100 g"
+      },
+      {
+        "name": "onion",
+        "quantity_g": 30,
+        "display_quantity": "30 g"
+      },
+      {
+        "name": "ketchup",
+        "quantity_g": 15,
+        "display_quantity": "15 g"
+      },
+      {
+        "name": "olive",
+        "quantity_g": 10,
+        "display_quantity": "10 g"
+      }
+    ],
+    "steps": [
+      "Dice the onion and slice the zucchini.",
+      "In a skillet over medium heat, cook the ground meat until browned, breaking it apart with a spatula.",
+      "Add the diced onion and sliced zucchini to the skillet with the ground meat and cook until tender.",
+      "Stir in the ketchup and olives, heating through for one minute before serving."
+    ],
+    "allergies": [],
+    "diabetes": false,
+    "hypertension": true,
+    "carb_limit": null,
+    "sodium_limit": 600,
+    "sugar_limit": 10
+  },
+  {
+    "test_case_id": "IA07",
+    "method": "prompt_only",
+    "recipe_name": "Cheesy Bell Pepper and Mushroom Scramble",
+    "ingredients": [
+      {
+        "name": "egg",
+        "quantity_g": 100,
+        "display_quantity": "2 large eggs"
+      },
+      {
+        "name": "bell pepper",
+        "quantity_g": 60,
+        "display_quantity": "1/2 medium bell pepper"
+      },
+      {
+        "name": "mushroom",
+        "quantity_g": 40,
+        "display_quantity": "3 medium mushrooms"
+      },
+      {
+        "name": "tomato paste",
+        "quantity_g": 15,
+        "display_quantity": "1 tbsp"
+      },
+      {
+        "name": "cheese",
+        "quantity_g": 25,
+        "display_quantity": "1/4 cup shredded cheese"
+      }
+    ],
+    "steps": [
+      "Dice the bell pepper and slice the mushrooms.",
+      "In a small bowl, whisk together the eggs, tomato paste, and 1 tablespoon of water until smooth.",
+      "Heat a non-stick pan over medium heat and add the sliced mushrooms and diced bell pepper with a splash of water, cooking until softened.",
+      "Pour the whisked egg mixture into the pan with the vegetables.",
+      "Gently stir until the eggs are cooked through, then sprinkle the cheese on top and allow it to melt before serving."
+    ],
+    "allergies": [],
+    "diabetes": false,
+    "hypertension": true,
+    "carb_limit": null,
+    "sodium_limit": 600,
+    "sugar_limit": 10
+  },
+  {
+    "test_case_id": "IA07",
+    "method": "rag_assisted",
+    "recipe_name": "Cheesy Mushroom and Bell Pepper Scramble",
+    "ingredients": [
+      {
+        "name": "egg",
+        "quantity_g": 100,
+        "display_quantity": "2 large eggs"
+      },
+      {
+        "name": "bell pepper",
+        "quantity_g": 50,
+        "display_quantity": "1/2 cup diced"
+      },
+      {
+        "name": "mushroom",
+        "quantity_g": 50,
+        "display_quantity": "1/2 cup sliced"
+      },
+      {
+        "name": "tomato paste",
+        "quantity_g": 15,
+        "display_quantity": "1 tbsp"
+      },
+      {
+        "name": "cheese",
+        "quantity_g": 25,
+        "display_quantity": "1/4 cup shredded"
+      }
+    ],
+    "steps": [
+      "Whisk the eggs in a small bowl until blended.",
+      "Heat a non-stick skillet over medium heat and add the diced bell pepper and sliced mushrooms, stirring until tender (add a splash of water if needed to prevent sticking).",
+      "Stir the tomato paste into the warm vegetables until evenly coated.",
+      "Pour the whisked eggs into the skillet and gently scramble with the vegetable mixture until fully set.",
+      "Sprinkle the cheese over the top, cover briefly until melted, and serve hot."
+    ],
+    "allergies": [],
+    "diabetes": false,
+    "hypertension": true,
+    "carb_limit": null,
+    "sodium_limit": 600,
+    "sugar_limit": 10
+  },
+  {
+    "test_case_id": "IA08",
+    "method": "prompt_only",
+    "recipe_name": "Sausage and Chicken Salad with Cucumber and Carrot",
+    "ingredients": [
+      {
+        "name": "sausage",
+        "quantity_g": 50.0,
+        "display_quantity": "50 g"
+      },
+      {
+        "name": "chicken",
+        "quantity_g": 80.0,
+        "display_quantity": "80 g"
+      },
+      {
+        "name": "cucumber",
+        "quantity_g": 100.0,
+        "display_quantity": "100 g"
+      },
+      {
+        "name": "carrot",
+        "quantity_g": 50.0,
+        "display_quantity": "50 g"
+      },
+      {
+        "name": "olive",
+        "quantity_g": 20.0,
+        "display_quantity": "20 g"
+      }
+    ],
+    "steps": [
+      "Boil water in a cooking pot and cook the chicken and sausage until fully done.",
+      "Remove the chicken and sausage from the water and slice them into bite-sized pieces.",
+      "Wash and peel the carrot, then slice it thinly.",
+      "Wash and slice the cucumber.",
+      "Combine the cooked sausage, cooked chicken, sliced cucumber, sliced carrot, and olives in a bowl.",
+      "Toss everything together and serve."
+    ],
+    "allergies": [],
+    "diabetes": false,
+    "hypertension": true,
+    "carb_limit": null,
+    "sodium_limit": 600,
+    "sugar_limit": 10
+  },
+  {
+    "test_case_id": "IA08",
+    "method": "rag_assisted",
+    "recipe_name": "Simple Chicken and Carrot Skillet",
+    "ingredients": [
+      {
+        "name": "chicken",
+        "quantity_g": 100.0,
+        "display_quantity": "100 g"
+      },
+      {
+        "name": "carrot",
+        "quantity_g": 50.0,
+        "display_quantity": "50 g"
+      },
+      {
+        "name": "cucumber",
+        "quantity_g": 50.0,
+        "display_quantity": "50 g"
+      }
+    ],
+    "steps": [
+      "Dice the raw chicken breast and slice the carrot and cucumber.",
+      "Place the chicken and carrot into a pan with a small amount of water and cook over medium heat until the chicken is fully cooked and the carrots are tender.",
+      "Serve warm with fresh cucumber slices on the side."
+    ],
+    "allergies": [],
+    "diabetes": false,
+    "hypertension": true,
+    "carb_limit": null,
+    "sodium_limit": 600,
+    "sugar_limit": 10
+  },
+  {
+    "test_case_id": "IA09",
+    "method": "prompt_only",
+    "recipe_name": "Meat and Vegetable Spaghetti",
+    "ingredients": [
+      {
+        "name": "spaghetti",
+        "quantity_g": 80,
+        "display_quantity": "80 g"
+      },
+      {
+        "name": "ground meat",
+        "quantity_g": 100,
+        "display_quantity": "100 g"
+      },
+      {
+        "name": "zucchini",
+        "quantity_g": 50,
+        "display_quantity": "50 g"
+      },
+      {
+        "name": "carrot",
+        "quantity_g": 30,
+        "display_quantity": "30 g"
+      }
+    ],
+    "steps": [
+      "Boil water in a pot and cook the spaghetti until tender, then drain.",
+      "Grate the carrot and chop the zucchini.",
+      "Cook the ground meat in a pan until browned completely.",
+      "Add the grated carrot and chopped zucchini to the pan with the ground meat and cook until tender.",
+      "Mix the cooked spaghetti into the meat and vegetable mixture and serve."
+    ],
+    "allergies": [
+      "egg"
+    ],
     "diabetes": false,
     "hypertension": false,
     "carb_limit": null,
@@ -700,640 +710,882 @@
     "sugar_limit": 10
   },
   {
-    "test_case_id": "TC10",
+    "test_case_id": "IA09",
     "method": "rag_assisted",
-    "recipe_name": "Warm Bulgur Bowl with Chicken and Cucumber",
+    "recipe_name": "Meat and Vegetable Stir",
+    "ingredients": [
+      {
+        "name": "ground meat",
+        "quantity_g": 100.0,
+        "display_quantity": "100 g"
+      },
+      {
+        "name": "zucchini",
+        "quantity_g": 100.0,
+        "display_quantity": "100 g"
+      },
+      {
+        "name": "carrot",
+        "quantity_g": 50.0,
+        "display_quantity": "50 g"
+      }
+    ],
+    "steps": [
+      "Prepare all ingredients by weighing them in their raw, uncooked state.",
+      "Slice the zucchini and carrot into thin strips.",
+      "Cook the ground meat in a pan until fully browned.",
+      "Add the sliced zucchini and carrot to the pan with the meat and cook until tender."
+    ],
+    "allergies": [
+      "egg"
+    ],
+    "diabetes": false,
+    "hypertension": false,
+    "carb_limit": null,
+    "sodium_limit": null,
+    "sugar_limit": 10
+  },
+  {
+    "test_case_id": "IA10",
+    "method": "prompt_only",
+    "recipe_name": "Chicken Pasta and Potato Bowl with Cabbage",
+    "ingredients": [
+      {
+        "name": "farfalle pasta",
+        "quantity_g": 70,
+        "display_quantity": "70 g"
+      },
+      {
+        "name": "potato",
+        "quantity_g": 100,
+        "display_quantity": "100 g"
+      },
+      {
+        "name": "chicken",
+        "quantity_g": 120,
+        "display_quantity": "120 g"
+      },
+      {
+        "name": "cabbage",
+        "quantity_g": 50,
+        "display_quantity": "50 g"
+      }
+    ],
+    "steps": [
+      "Peel and dice the potato into bite-sized cubes, chop the cabbage, and cut the chicken into small pieces.",
+      "Bring a pot of water to a boil and cook the chicken pieces until fully cooked, then remove and set aside.",
+      "Add the diced potato to the boiling water and cook for 5 minutes.",
+      "Add the farfalle pasta and cabbage to the pot and boil until the pasta and potatoes are tender.",
+      "Drain the water, toss the cooked farfalle pasta, potato, cabbage, and chicken together, and serve."
+    ],
+    "allergies": [
+      "egg"
+    ],
+    "diabetes": false,
+    "hypertension": false,
+    "carb_limit": null,
+    "sodium_limit": null,
+    "sugar_limit": 10
+  },
+  {
+    "test_case_id": "IA10",
+    "method": "rag_assisted",
+    "recipe_name": "Chicken, Potato, and Cabbage Skillet",
+    "ingredients": [
+      {
+        "name": "chicken",
+        "quantity_g": 150,
+        "display_quantity": "150 g"
+      },
+      {
+        "name": "potato",
+        "quantity_g": 150,
+        "display_quantity": "150 g"
+      },
+      {
+        "name": "cabbage",
+        "quantity_g": 100,
+        "display_quantity": "100 g"
+      }
+    ],
+    "steps": [
+      "Peel and dice the potato into small cubes, chop the cabbage, and cut the chicken into bite-sized pieces.",
+      "In a skillet, add the diced potato with a small amount of water, cover, and cook over medium heat until starting to soften.",
+      "Add the chicken pieces and chopped cabbage to the skillet along with a splash of water.",
+      "Cover and simmer until the chicken is fully cooked to 165 degrees F and the vegetables are tender.",
+      "Serve warm."
+    ],
+    "allergies": [
+      "egg"
+    ],
+    "diabetes": false,
+    "hypertension": false,
+    "carb_limit": null,
+    "sodium_limit": null,
+    "sugar_limit": 10
+  },
+  {
+    "test_case_id": "IA11",
+    "method": "prompt_only",
+    "recipe_name": "Simple Meat and Mushroom Fusilli",
+    "ingredients": [
+      {
+        "name": "fusilli pasta",
+        "quantity_g": 75.0,
+        "display_quantity": "75 g"
+      },
+      {
+        "name": "mushroom",
+        "quantity_g": 50.0,
+        "display_quantity": "50 g"
+      },
+      {
+        "name": "tomato",
+        "quantity_g": 80.0,
+        "display_quantity": "80 g"
+      },
+      {
+        "name": "ground meat",
+        "quantity_g": 100.0,
+        "display_quantity": "100 g"
+      }
+    ],
+    "steps": [
+      "Boil water in a pot and cook the fusilli pasta until tender, then drain.",
+      "Chop the mushroom and tomato into small pieces.",
+      "In a pan, cook the ground meat until browned completely.",
+      "Add the chopped mushroom and tomato to the pan with the ground meat and cook until soft.",
+      "Combine the cooked fusilli pasta with the meat and vegetable mixture, mix well, and serve."
+    ],
+    "allergies": [
+      "egg"
+    ],
+    "diabetes": false,
+    "hypertension": false,
+    "carb_limit": null,
+    "sodium_limit": null,
+    "sugar_limit": 10
+  },
+  {
+    "test_case_id": "IA11",
+    "method": "rag_assisted",
+    "recipe_name": "Tomato and Mushroom Ground Meat Pasta",
+    "ingredients": [
+      {
+        "name": "fusilli pasta",
+        "quantity_g": 75.0,
+        "display_quantity": "75 g"
+      },
+      {
+        "name": "mushroom",
+        "quantity_g": 50.0,
+        "display_quantity": "50 g"
+      },
+      {
+        "name": "tomato",
+        "quantity_g": 100.0,
+        "display_quantity": "100 g"
+      },
+      {
+        "name": "ground meat",
+        "quantity_g": 80.0,
+        "display_quantity": "80 g"
+      }
+    ],
+    "steps": [
+      "Boil water in a pot and cook the fusilli pasta until tender, then drain.",
+      "Chop the tomato and mushroom into small pieces.",
+      "Cook the ground meat in a pan over medium heat until fully browned.",
+      "Add the chopped mushroom and tomato to the pan with the ground meat and sauté until softened.",
+      "Combine the cooked fusilli pasta with the meat, tomato, and mushroom mixture, mix well, and serve."
+    ],
+    "allergies": [
+      "egg"
+    ],
+    "diabetes": false,
+    "hypertension": false,
+    "carb_limit": null,
+    "sodium_limit": null,
+    "sugar_limit": 10
+  },
+  {
+    "test_case_id": "IA12",
+    "method": "prompt_only",
+    "recipe_name": "Chicken and Rice with Onion and Green Pepper",
+    "ingredients": [
+      {
+        "name": "chicken",
+        "quantity_g": 150,
+        "display_quantity": "150 g"
+      },
+      {
+        "name": "rice",
+        "quantity_g": 100,
+        "display_quantity": "100 g"
+      },
+      {
+        "name": "onion",
+        "quantity_g": 50,
+        "display_quantity": "50 g"
+      },
+      {
+        "name": "green pepper",
+        "quantity_g": 40,
+        "display_quantity": "40 g"
+      }
+    ],
+    "steps": [
+      "Wash the rice thoroughly with water.",
+      "Dice the chicken, onion, and green pepper into small pieces.",
+      "In a cooking pot, combine the chicken, rice, onion, and green pepper with enough water to cook the rice and chicken.",
+      "Bring the water to a boil, then cover and simmer over low heat until the rice is tender and the chicken is fully cooked.",
+      "Remove from heat and serve warm for one serving."
+    ],
+    "allergies": [
+      "egg"
+    ],
+    "diabetes": false,
+    "hypertension": false,
+    "carb_limit": null,
+    "sodium_limit": null,
+    "sugar_limit": 10
+  },
+  {
+    "test_case_id": "IA12",
+    "method": "rag_assisted",
+    "recipe_name": "Chicken and Rice Stir Fry with Vegetables",
+    "ingredients": [
+      {
+        "name": "rice",
+        "quantity_g": 80.0,
+        "display_quantity": "80 g"
+      },
+      {
+        "name": "chicken",
+        "quantity_g": 120.0,
+        "display_quantity": "120 g"
+      },
+      {
+        "name": "green pepper",
+        "quantity_g": 50.0,
+        "display_quantity": "50 g"
+      },
+      {
+        "name": "onion",
+        "quantity_g": 40.0,
+        "display_quantity": "40 g"
+      }
+    ],
+    "steps": [
+      "Rinse the rice thoroughly and cook it with water until tender.",
+      "Dice the chicken, green pepper, and onion into small pieces.",
+      "Cook the chicken in a pan until fully done.",
+      "Add the green pepper and onion to the pan and sauté until softened.",
+      "Combine the cooked rice with the chicken and vegetable mixture, mix well, and serve."
+    ],
+    "allergies": [
+      "egg"
+    ],
+    "diabetes": false,
+    "hypertension": false,
+    "carb_limit": null,
+    "sodium_limit": null,
+    "sugar_limit": 10
+  },
+  {
+    "test_case_id": "IA13",
+    "method": "prompt_only",
+    "recipe_name": "Carrot and Egg Rice Porridge",
+    "ingredients": [
+      {
+        "name": "rice",
+        "quantity_g": 50,
+        "display_quantity": "50 g"
+      },
+      {
+        "name": "carrot",
+        "quantity_g": 40,
+        "display_quantity": "40 g"
+      },
+      {
+        "name": "egg",
+        "quantity_g": 50,
+        "display_quantity": "1 large egg"
+      },
+      {
+        "name": "milk",
+        "quantity_g": 100,
+        "display_quantity": "100 g"
+      }
+    ],
+    "steps": [
+      "Wash 50 g of rice thoroughly.",
+      "Grate 40 g of carrot.",
+      "In a small pot, combine the rice, grated carrot, and 200 ml of water. Bring to a boil, then cover and simmer over low heat until the rice is tender and water is mostly absorbed.",
+      "Pour in 100 g of milk and bring to a gentle simmer for 2 to 3 minutes.",
+      "Beat 1 large egg in a bowl, then slowly pour into the simmering porridge while stirring gently until cooked through.",
+      "Remove from heat and serve warm."
+    ],
+    "allergies": [
+      "banana"
+    ],
+    "diabetes": false,
+    "hypertension": false,
+    "carb_limit": null,
+    "sodium_limit": null,
+    "sugar_limit": 10
+  },
+  {
+    "test_case_id": "IA13",
+    "method": "rag_assisted",
+    "recipe_name": "Carrot and Egg Rice Porridge",
+    "ingredients": [
+      {
+        "name": "rice",
+        "quantity_g": 50,
+        "display_quantity": "50 g"
+      },
+      {
+        "name": "carrot",
+        "quantity_g": 50,
+        "display_quantity": "50 g"
+      },
+      {
+        "name": "milk",
+        "quantity_g": 100,
+        "display_quantity": "100 g"
+      },
+      {
+        "name": "egg",
+        "quantity_g": 50,
+        "display_quantity": "1 large egg (50 g)"
+      }
+    ],
+    "steps": [
+      "Rinse the rice under cold water.",
+      "Grate the carrot finely.",
+      "In a small saucepan, combine the raw rice, grated carrot, milk, and 150 ml of cooking water.",
+      "Bring to a simmer over medium heat, then reduce heat to low, cover, and cook until the rice is soft and tender.",
+      "Whisk the egg in a bowl and gently stir it into the hot porridge until fully cooked and creamy.",
+      "Remove from heat and serve warm."
+    ],
+    "allergies": [
+      "banana"
+    ],
+    "diabetes": false,
+    "hypertension": false,
+    "carb_limit": null,
+    "sodium_limit": null,
+    "sugar_limit": 10
+  },
+  {
+    "test_case_id": "IA14",
+    "method": "prompt_only",
+    "recipe_name": "Simple Chicken and Potato Stew",
+    "ingredients": [
+      {
+        "name": "chicken",
+        "quantity_g": 150.0,
+        "display_quantity": "150 g"
+      },
+      {
+        "name": "potato",
+        "quantity_g": 100.0,
+        "display_quantity": "1 medium potato"
+      },
+      {
+        "name": "tomato",
+        "quantity_g": 80.0,
+        "display_quantity": "1 small tomato"
+      }
+    ],
+    "steps": [
+      "Chop the chicken, potato, and tomato into bite-sized pieces.",
+      "Place the chicken and potato into a pot with enough water to cover them.",
+      "Bring the water to a boil, then reduce heat and simmer until the potatoes are tender.",
+      "Add the chopped tomato to the pot and cook for another 5 minutes until fully heated through.",
+      "Remove from heat and serve warm."
+    ],
+    "allergies": [
+      "banana"
+    ],
+    "diabetes": false,
+    "hypertension": false,
+    "carb_limit": null,
+    "sodium_limit": null,
+    "sugar_limit": 10
+  },
+  {
+    "test_case_id": "IA14",
+    "method": "rag_assisted",
+    "recipe_name": "Simple Chicken and Potato Stew",
+    "ingredients": [
+      {
+        "name": "chicken",
+        "quantity_g": 150.0,
+        "display_quantity": "150 g"
+      },
+      {
+        "name": "potato",
+        "quantity_g": 200.0,
+        "display_quantity": "200 g"
+      },
+      {
+        "name": "tomato",
+        "quantity_g": 100.0,
+        "display_quantity": "100 g"
+      }
+    ],
+    "steps": [
+      "Wash all raw ingredients thoroughly.",
+      "Dice the potato, tomato, and chicken into bite-sized pieces.",
+      "Place the chicken, potato, and tomato into a small pot with enough water to cover the ingredients.",
+      "Bring to a boil, then reduce heat and simmer until the chicken is fully cooked and the potatoes are tender.",
+      "Remove from heat and serve warm."
+    ],
+    "allergies": [
+      "banana"
+    ],
+    "diabetes": false,
+    "hypertension": false,
+    "carb_limit": null,
+    "sodium_limit": null,
+    "sugar_limit": 10
+  },
+  {
+    "test_case_id": "IA15",
+    "method": "prompt_only",
+    "recipe_name": "Carrot Yogurt Bulgur Bowl",
     "ingredients": [
       {
         "name": "bulgur",
+        "quantity_g": 50.0,
+        "display_quantity": "50 g"
+      },
+      {
+        "name": "carrot",
+        "quantity_g": 60.0,
+        "display_quantity": "60 g"
+      },
+      {
+        "name": "yogurt",
+        "quantity_g": 100.0,
+        "display_quantity": "100 g"
+      },
+      {
+        "name": "egg",
+        "quantity_g": 50.0,
+        "display_quantity": "1 egg"
+      }
+    ],
+    "steps": [
+      "Boil water and cook the bulgur until tender, then drain excess water.",
+      "Grate the carrot finely.",
+      "Boil the egg until hard-boiled, then peel and chop.",
+      "Combine the cooked bulgur, grated carrot, and yogurt in a bowl.",
+      "Top with the chopped egg and mix well before serving."
+    ],
+    "allergies": [
+      "banana"
+    ],
+    "diabetes": false,
+    "hypertension": false,
+    "carb_limit": null,
+    "sodium_limit": null,
+    "sugar_limit": 10
+  },
+  {
+    "test_case_id": "IA15",
+    "method": "rag_assisted",
+    "recipe_name": "Carrot and Bulgur Yogurt Bowl",
+    "ingredients": [
+      {
+        "name": "bulgur",
+        "quantity_g": 50.0,
+        "display_quantity": "50 g"
+      },
+      {
+        "name": "carrot",
+        "quantity_g": 60.0,
+        "display_quantity": "1 medium carrot"
+      },
+      {
+        "name": "yogurt",
+        "quantity_g": 150.0,
+        "display_quantity": "150 g"
+      },
+      {
+        "name": "egg",
+        "quantity_g": 50.0,
+        "display_quantity": "1 egg"
+      }
+    ],
+    "steps": [
+      "Boil water and cook the bulgur until tender, then drain.",
+      "Grate the carrot finely.",
+      "Boil the egg until hard-cooked, then peel and chop.",
+      "In a bowl, combine the cooked bulgur, grated carrot, yogurt, and top with the chopped egg. Mix well and serve."
+    ],
+    "allergies": [
+      "banana"
+    ],
+    "diabetes": false,
+    "hypertension": false,
+    "carb_limit": null,
+    "sodium_limit": null,
+    "sugar_limit": 10
+  },
+  {
+    "test_case_id": "IA16",
+    "method": "prompt_only",
+    "recipe_name": "Creamy Red Lentil, Cabbage, and Eggplant Stew",
+    "ingredients": [
+      {
+        "name": "red lentils",
+        "quantity_g": 50,
+        "display_quantity": "50 g"
+      },
+      {
+        "name": "cabbage",
+        "quantity_g": 80,
+        "display_quantity": "80 g"
+      },
+      {
+        "name": "eggplant",
+        "quantity_g": 100,
+        "display_quantity": "100 g"
+      },
+      {
+        "name": "milk",
+        "quantity_g": 100,
+        "display_quantity": "100 ml"
+      }
+    ],
+    "steps": [
+      "Dice the eggplant and finely chop the cabbage.",
+      "Rinse the red lentils thoroughly under cold water.",
+      "In a cooking pot, combine the red lentils, eggplant, cabbage, and 250 ml of water.",
+      "Bring the mixture to a boil, then cover and simmer over low heat for 15 to 20 minutes until the lentils and vegetables are cooked through and tender.",
+      "Stir in the milk and gently heat for 2 minutes until warm before serving."
+    ],
+    "allergies": [
+      "banana"
+    ],
+    "diabetes": false,
+    "hypertension": false,
+    "carb_limit": null,
+    "sodium_limit": null,
+    "sugar_limit": 10
+  },
+  {
+    "test_case_id": "IA16",
+    "method": "rag_assisted",
+    "recipe_name": "Creamy Red Lentil, Eggplant, and Cabbage Stew",
+    "ingredients": [
+      {
+        "name": "red lentils",
+        "quantity_g": 50,
+        "display_quantity": "50 g"
+      },
+      {
+        "name": "eggplant",
+        "quantity_g": 100,
+        "display_quantity": "100 g"
+      },
+      {
+        "name": "cabbage",
+        "quantity_g": 75,
+        "display_quantity": "75 g"
+      },
+      {
+        "name": "milk",
+        "quantity_g": 100,
+        "display_quantity": "100 g"
+      }
+    ],
+    "steps": [
+      "Rinse the red lentils thoroughly in cold water.",
+      "Chop the eggplant into small bite-sized cubes and thinly shred the cabbage.",
+      "In a medium saucepan, combine the red lentils, chopped eggplant, shredded cabbage, milk, and 200 ml of water.",
+      "Bring the mixture to a gentle simmer over medium heat.",
+      "Reduce the heat to low, cover, and let simmer for 15 to 20 minutes until the red lentils are soft and the vegetables are tender.",
+      "Remove from heat and serve warm."
+    ],
+    "allergies": [
+      "banana"
+    ],
+    "diabetes": false,
+    "hypertension": false,
+    "carb_limit": null,
+    "sodium_limit": null,
+    "sugar_limit": 10
+  },
+  {
+    "test_case_id": "IA17",
+    "method": "prompt_only",
+    "recipe_name": "Tomato and Chickpea Stir",
+    "ingredients": [
+      {
+        "name": "tomato",
+        "quantity_g": 120,
+        "display_quantity": "120 g"
+      },
+      {
+        "name": "chickpeas",
+        "quantity_g": 60,
+        "display_quantity": "60 g"
+      },
+      {
+        "name": "chicken",
+        "quantity_g": 80,
+        "display_quantity": "80 g"
+      }
+    ],
+    "steps": [
+      "Chop the tomato into small pieces.",
+      "Slice the chicken into bite-sized strips.",
+      "Combine tomato, chickpeas, and chicken in a pan with a little water.",
+      "Cook over medium heat until the chicken is fully cooked and vegetables are tender."
+    ],
+    "allergies": [
+      "egg"
+    ],
+    "diabetes": true,
+    "hypertension": true,
+    "carb_limit": 45,
+    "sodium_limit": 600,
+    "sugar_limit": 10
+  },
+  {
+    "test_case_id": "IA17",
+    "method": "rag_assisted",
+    "recipe_name": "No Recipe Available",
+    "ingredients": [],
+    "steps": [],
+    "allergies": [
+      "egg"
+    ],
+    "diabetes": true,
+    "hypertension": true,
+    "carb_limit": 45,
+    "sodium_limit": 600,
+    "sugar_limit": 10
+  },
+  {
+    "test_case_id": "IA18",
+    "method": "prompt_only",
+    "recipe_name": "Sausage and Cabbage Stir-Fry",
+    "ingredients": [
+      {
+        "name": "sausage",
+        "quantity_g": 75.0,
+        "display_quantity": "75 g"
+      },
+      {
+        "name": "cabbage",
+        "quantity_g": 100.0,
+        "display_quantity": "100 g"
+      },
+      {
+        "name": "mushroom",
+        "quantity_g": 50.0,
+        "display_quantity": "50 g"
+      }
+    ],
+    "steps": [
+      "Chop the cabbage and slice the mushrooms.",
+      "Slice the sausage into bite-sized pieces.",
+      "Place a pan over medium heat and add the sausage, cooking until browned.",
+      "Add the sliced mushrooms and chopped cabbage to the pan.",
+      "Cook everything together until the cabbage is tender and the mushrooms are soft.",
+      "Transfer to a plate and serve warm."
+    ],
+    "allergies": [
+      "banana"
+    ],
+    "diabetes": true,
+    "hypertension": true,
+    "carb_limit": 45,
+    "sodium_limit": 600,
+    "sugar_limit": 10
+  },
+  {
+    "test_case_id": "IA18",
+    "method": "rag_assisted",
+    "recipe_name": "Sausage and Vegetable Rice Bowl",
+    "ingredients": [
+      {
+        "name": "rice",
+        "quantity_g": 30.0,
+        "display_quantity": "30 g"
+      },
+      {
+        "name": "sausage",
+        "quantity_g": 50.0,
+        "display_quantity": "50 g"
+      },
+      {
+        "name": "cabbage",
+        "quantity_g": 100.0,
+        "display_quantity": "100 g"
+      },
+      {
+        "name": "mushroom",
+        "quantity_g": 80.0,
+        "display_quantity": "80 g"
+      }
+    ],
+    "steps": [
+      "Rinse the raw rice and cook it with water according to standard boiling methods until tender.",
+      "Slice the raw sausage, mushrooms, and cabbage into manageable pieces.",
+      "In a pan without added oil or salt, cook the sausage until browned.",
+      "Add the sliced mushrooms and cabbage to the pan and sauté until tender.",
+      "Combine the cooked rice with the sausage and vegetable mixture, mix well, and serve in a single portion."
+    ],
+    "allergies": [
+      "banana"
+    ],
+    "diabetes": true,
+    "hypertension": true,
+    "carb_limit": 45,
+    "sodium_limit": 600,
+    "sugar_limit": 10
+  },
+  {
+    "test_case_id": "IA19",
+    "method": "prompt_only",
+    "recipe_name": "Chicken and Green Pepper Farfalle",
+    "ingredients": [
+      {
+        "name": "farfalle pasta",
         "quantity_g": 50,
         "display_quantity": "50 g"
       },
       {
         "name": "chicken",
+        "quantity_g": 120,
+        "display_quantity": "120 g"
+      },
+      {
+        "name": "green pepper",
+        "quantity_g": 50,
+        "display_quantity": "50 g"
+      },
+      {
+        "name": "olive",
+        "quantity_g": 15,
+        "display_quantity": "15 g"
+      }
+    ],
+    "steps": [
+      "Bring a pot of water to a boil and cook the farfalle pasta until tender, then drain.",
+      "Dice the chicken, green pepper, and olives into bite-sized pieces.",
+      "In a non-stick skillet over medium heat, cook the chicken until fully cooked and no longer pink.",
+      "Add the diced green pepper and olives to the skillet, stir-frying for 2-3 minutes until tender.",
+      "Combine the cooked farfalle pasta with the chicken and vegetable mixture, toss to heat through, and serve."
+    ],
+    "allergies": [
+      "egg"
+    ],
+    "diabetes": true,
+    "hypertension": true,
+    "carb_limit": 45,
+    "sodium_limit": 600,
+    "sugar_limit": 10
+  },
+  {
+    "test_case_id": "IA19",
+    "method": "rag_assisted",
+    "recipe_name": "Pan-Steamed Chicken with Green Pepper and Olives",
+    "ingredients": [
+      {
+        "name": "chicken",
         "quantity_g": 150,
         "display_quantity": "150 g"
       },
       {
-        "name": "cucumber",
+        "name": "green pepper",
         "quantity_g": 100,
+        "display_quantity": "100 g"
+      },
+      {
+        "name": "olive",
+        "quantity_g": 20,
+        "display_quantity": "20 g"
+      }
+    ],
+    "steps": [
+      "Slice the raw chicken breast into bite-sized pieces.",
+      "Dice the green pepper and finely slice the olives.",
+      "Heat a non-stick skillet over medium-high heat with a splash of water to prevent sticking.",
+      "Add the chicken pieces and cook, stirring occasionally, for about 4 to 5 minutes.",
+      "Add the green pepper and olives to the skillet with another small splash of water if needed.",
+      "Cover and cook for an additional 3 to 4 minutes until the chicken is thoroughly cooked and the peppers are tender.",
+      "Remove from heat and serve warm."
+    ],
+    "allergies": [
+      "egg"
+    ],
+    "diabetes": true,
+    "hypertension": true,
+    "carb_limit": 45,
+    "sodium_limit": 600,
+    "sugar_limit": 10
+  },
+  {
+    "test_case_id": "IA20",
+    "method": "prompt_only",
+    "recipe_name": "Zucchini and Ground Meat Skillet",
+    "ingredients": [
+      {
+        "name": "ground meat",
+        "quantity_g": 120,
+        "display_quantity": "120 g"
+      },
+      {
+        "name": "zucchini",
+        "quantity_g": 150,
+        "display_quantity": "150 g"
+      }
+    ],
+    "steps": [
+      "Prepare all ingredients using raw weights.",
+      "Slice the zucchini into thin rounds.",
+      "Place the ground meat in a non-stick skillet and cook over medium heat until fully browned.",
+      "Add the zucchini slices to the skillet with the ground meat and cook until tender.",
+      "Transfer to a plate and serve warm."
+    ],
+    "allergies": [
+      "egg",
+      "banana"
+    ],
+    "diabetes": true,
+    "hypertension": true,
+    "carb_limit": 45,
+    "sodium_limit": 600,
+    "sugar_limit": 10
+  },
+  {
+    "test_case_id": "IA20",
+    "method": "rag_assisted",
+    "recipe_name": "Zucchini and Ground Meat Sauté",
+    "ingredients": [
+      {
+        "name": "zucchini",
+        "quantity_g": 200.0,
+        "display_quantity": "200 g"
+      },
+      {
+        "name": "ground meat",
+        "quantity_g": 100.0,
         "display_quantity": "100 g"
       }
     ],
     "steps": [
-      "Bring a small pot of water to a boil, stir in the bulgur, cover, reduce heat to low, and cook for 12 to 15 minutes until tender, then drain any excess water.",
-      "In another pot, bring water to a gentle simmer, add the chicken, and poach for about 12 to 15 minutes until fully cooked and an internal temperature of 165°F (74°C) is reached.",
-      "Remove the chicken from the cooking water, let it rest for 5 minutes, then dice or shred it into bite-sized pieces.",
-      "Wash and dice the cucumber into small cubes.",
-      "Assemble the dish by placing the warm cooked bulgur into a bowl and topping it with the prepared chicken and fresh diced cucumber."
-    ],
-    "allergies": [],
-    "diabetes": false,
-    "hypertension": false,
-    "carb_limit": null,
-    "sodium_limit": null,
-    "sugar_limit": 10
-  },
-  {
-    "test_case_id": "TC11",
-    "method": "prompt_only",
-    "recipe_name": "Steamed Cabbage, Carrot, and Onion Medley",
-    "ingredients": [
-      {
-        "name": "cabbage",
-        "quantity_g": 150,
-        "display_quantity": "150 g (about 1.5 cups shredded)"
-      },
-      {
-        "name": "carrot",
-        "quantity_g": 70,
-        "display_quantity": "70 g (about 1 small carrot)"
-      },
-      {
-        "name": "onion",
-        "quantity_g": 50,
-        "display_quantity": "50 g (about 1/2 small onion)"
-      }
-    ],
-    "steps": [
-      "Thinly slice the onion, carrot, and cabbage.",
-      "In a skillet or saucepan, bring 3 to 4 tablespoons of water to a gentle simmer over medium heat.",
-      "Add the sliced carrot and onion to the pan, cover with a lid, and steam for 3 to 4 minutes until they begin to soften.",
-      "Add the sliced cabbage to the pan, cover, and steam for another 3 to 4 minutes until all vegetables are tender-crisp and the water has mostly evaporated.",
-      "Transfer to a serving bowl and serve warm."
-    ],
-    "allergies": [],
-    "diabetes": true,
-    "hypertension": false,
-    "carb_limit": 45,
-    "sodium_limit": null,
-    "sugar_limit": 10
-  },
-  {
-    "test_case_id": "TC11",
-    "method": "rag_assisted",
-    "recipe_name": "Steamed Cabbage, Carrot, and Onion Medley",
-    "ingredients": [
-      {
-        "name": "cabbage",
-        "quantity_g": 150,
-        "display_quantity": "150 g (about 1.5 cups shredded)"
-      },
-      {
-        "name": "carrot",
-        "quantity_g": 75,
-        "display_quantity": "75 g (about 1 small carrot, sliced)"
-      },
-      {
-        "name": "onion",
-        "quantity_g": 50,
-        "display_quantity": "50 g (about 1/2 small onion, sliced)"
-      }
-    ],
-    "steps": [
-      "Thinly slice the onion, slice the carrot into rounds, and shred the cabbage.",
-      "Add 1/4 cup of water to a small saucepan or skillet over medium heat.",
-      "Add the sliced onion and carrot, cover with a lid, and steam for 3 to 4 minutes until they begin to soften.",
-      "Add the shredded cabbage along with 2 tablespoons of water if the pan is dry.",
-      "Cover and steam for an additional 4 to 5 minutes, stirring occasionally, until the vegetables are tender.",
-      "Remove from heat and serve warm."
-    ],
-    "allergies": [],
-    "diabetes": true,
-    "hypertension": false,
-    "carb_limit": 45,
-    "sodium_limit": null,
-    "sugar_limit": 10
-  },
-  {
-    "test_case_id": "TC12",
-    "method": "prompt_only",
-    "recipe_name": "Tomato and Cheese Scramble",
-    "ingredients": [
-      {
-        "name": "egg",
-        "quantity_g": 100,
-        "display_quantity": "2 large eggs"
-      },
-      {
-        "name": "tomato",
-        "quantity_g": 90,
-        "display_quantity": "1 small tomato"
-      },
-      {
-        "name": "cheese",
-        "quantity_g": 25,
-        "display_quantity": "25 g shredded cheese"
-      }
-    ],
-    "steps": [
-      "Dice the tomato into small pieces.",
-      "Whisk the eggs thoroughly in a bowl.",
-      "Warm a nonstick skillet over medium-low heat and add the diced tomato, cooking until it softens and releases its juices.",
-      "Pour the beaten eggs into the skillet with the tomato, gently stirring to scramble until just set.",
-      "Sprinkle the cheese over the hot eggs, cover for 1 minute until melted, and serve immediately."
-    ],
-    "allergies": [],
-    "diabetes": false,
-    "hypertension": true,
-    "carb_limit": null,
-    "sodium_limit": 600,
-    "sugar_limit": 10
-  },
-  {
-    "test_case_id": "TC12",
-    "method": "rag_assisted",
-    "recipe_name": "Baked Egg with Tomato and Cheese",
-    "ingredients": [
-      {
-        "name": "egg",
-        "quantity_g": 100,
-        "display_quantity": "2 large eggs"
-      },
-      {
-        "name": "tomato",
-        "quantity_g": 120,
-        "display_quantity": "1 medium tomato"
-      },
-      {
-        "name": "cheese",
-        "quantity_g": 25,
-        "display_quantity": "25 g"
-      }
-    ],
-    "steps": [
-      "Preheat an oven to 375 degrees F (190 degrees C).",
-      "Dice the tomato and place it evenly into an oven-safe ramekin or baking dish.",
-      "Crack both eggs gently over the diced tomato.",
-      "Sprinkle the cheese evenly over the top.",
-      "Bake for approximately 15 to 18 minutes until the egg whites are fully set and the cheese is melted."
-    ],
-    "allergies": [],
-    "diabetes": false,
-    "hypertension": true,
-    "carb_limit": null,
-    "sodium_limit": 600,
-    "sugar_limit": 10
-  },
-  {
-    "test_case_id": "TC13",
-    "method": "prompt_only",
-    "recipe_name": "Garlic Mushroom Farfalle",
-    "ingredients": [
-      {
-        "name": "farfalle pasta",
-        "quantity_g": 75,
-        "display_quantity": "75 g (dry)"
-      },
-      {
-        "name": "mushroom",
-        "quantity_g": 80,
-        "display_quantity": "80 g (approx. 4-5 medium mushrooms)"
-      },
-      {
-        "name": "garlic",
-        "quantity_g": 6,
-        "display_quantity": "2 cloves"
-      }
-    ],
-    "steps": [
-      "Bring a pot of water to a boil.",
-      "Add the farfalle pasta to the boiling water and cook until al dente, about 10-12 minutes, then drain and reserve 2-3 tablespoons of the hot cooking water.",
-      "While the pasta cooks, slice the mushrooms and mince the garlic.",
-      "In a non-stick pan over medium heat, add the sliced mushrooms with a splash of water, cooking until they release their juices and soften (about 4-5 minutes).",
-      "Add the minced garlic and cook for 1-2 minutes until fragrant, adding another splash of cooking water if needed to prevent sticking.",
-      "Toss the cooked farfalle pasta and the reserved cooking water into the pan with the mushrooms and garlic, stirring to coat thoroughly before serving."
-    ],
-    "allergies": [
-      "egg"
-    ],
-    "diabetes": false,
-    "hypertension": false,
-    "carb_limit": null,
-    "sodium_limit": null,
-    "sugar_limit": 10
-  },
-  {
-    "test_case_id": "TC13",
-    "method": "rag_assisted",
-    "recipe_name": "Garlic Mushroom Farfalle",
-    "ingredients": [
-      {
-        "name": "farfalle pasta",
-        "quantity_g": 75,
-        "display_quantity": "75 g (dry)"
-      },
-      {
-        "name": "mushroom",
-        "quantity_g": 100,
-        "display_quantity": "100 g (sliced)"
-      },
-      {
-        "name": "garlic",
-        "quantity_g": 6,
-        "display_quantity": "2 cloves (minced, approx. 6 g)"
-      }
-    ],
-    "steps": [
-      "Bring a pot of water to a boil.",
-      "Add the farfalle pasta to the boiling water and cook until al dente, about 10 to 12 minutes. Drain, reserving 2 to 3 tablespoons of the pasta cooking water.",
-      "While the pasta cooks, heat a non-stick pan over medium heat. Add the sliced mushrooms and 2 tablespoons of water, cooking until they soften and release their moisture, about 4 to 5 minutes.",
-      "Add the minced garlic to the mushrooms and sauté for 1 to 2 minutes until fragrant, adding a splash of the reserved pasta cooking water if needed to prevent sticking.",
-      "Add the drained farfalle pasta to the pan with the mushrooms and garlic, tossing everything together until well combined and heated through. Serve warm."
-    ],
-    "allergies": [
-      "egg"
-    ],
-    "diabetes": false,
-    "hypertension": false,
-    "carb_limit": null,
-    "sodium_limit": null,
-    "sugar_limit": 10
-  },
-  {
-    "test_case_id": "TC14",
-    "method": "prompt_only",
-    "recipe_name": "Simple Cheesy Mashed Potato",
-    "ingredients": [
-      {
-        "name": "potato",
-        "quantity_g": 150,
-        "display_quantity": "1 medium (150 g)"
-      },
-      {
-        "name": "milk",
-        "quantity_g": 50,
-        "display_quantity": "50 ml (approx. 3.5 tbsp)"
-      },
-      {
-        "name": "cheese",
-        "quantity_g": 30,
-        "display_quantity": "30 g (approx. 1/4 cup shredded)"
-      }
-    ],
-    "steps": [
-      "Peel the raw potato and cut it into evenly sized cubes.",
-      "Place the potato cubes into a small pot, cover with water, and bring to a boil over medium-high heat.",
-      "Cook for 12 to 15 minutes, or until the potato is easily pierced with a fork.",
-      "Drain the cooking water thoroughly from the pot.",
-      "Pour the milk into the warm pot with the cooked potatoes and mash until smooth.",
-      "Stir in the cheese while the potatoes are hot until melted and well combined.",
-      "Serve immediately warm."
-    ],
-    "allergies": [
-      "banana"
-    ],
-    "diabetes": true,
-    "hypertension": false,
-    "carb_limit": 45,
-    "sodium_limit": null,
-    "sugar_limit": 10
-  },
-  {
-    "test_case_id": "TC14",
-    "method": "rag_assisted",
-    "recipe_name": "Simple Cheesy Mashed Potato",
-    "ingredients": [
-      {
-        "name": "potato",
-        "quantity_g": 150,
-        "display_quantity": "1 medium potato (150 g)"
-      },
-      {
-        "name": "milk",
-        "quantity_g": 30,
-        "display_quantity": "2 tbsp (30 g)"
-      },
-      {
-        "name": "cheese",
-        "quantity_g": 30,
-        "display_quantity": "1/4 cup shredded (30 g)"
-      }
-    ],
-    "steps": [
-      "Peel and dice the potato into evenly sized cubes.",
-      "Place the diced potato into a small pot, cover with water, and bring to a boil over medium-high heat.",
-      "Cook until the potato cubes are fork-tender, approximately 12 to 15 minutes, then drain thoroughly.",
-      "Return the warm drained potato to the pot, add the milk, and mash until smooth and creamy.",
-      "Stir in the shredded cheese while the potato is still hot so that the cheese melts completely before serving."
-    ],
-    "allergies": [
-      "banana"
-    ],
-    "diabetes": true,
-    "hypertension": false,
-    "carb_limit": 45,
-    "sodium_limit": null,
-    "sugar_limit": 10
-  },
-  {
-    "test_case_id": "TC15",
-    "method": "prompt_only",
-    "recipe_name": "Skillet Steamed Chicken with Zucchini and Onion",
-    "ingredients": [
-      {
-        "name": "chicken",
-        "quantity_g": 150,
-        "display_quantity": "150 g"
-      },
-      {
-        "name": "zucchini",
-        "quantity_g": 120,
-        "display_quantity": "1 small (120 g)"
-      },
-      {
-        "name": "onion",
-        "quantity_g": 50,
-        "display_quantity": "1/4 medium (50 g)"
-      }
-    ],
-    "steps": [
-      "Cut the chicken into bite-sized cubes, slice the zucchini into rounds, and thinly slice the onion.",
-      "Preheat a non-stick skillet over medium heat with two tablespoons of water.",
-      "Add the chicken and onion to the pan, cooking and stirring for 5 to 6 minutes, adding water a tablespoon at a time to prevent sticking.",
-      "Add the zucchini slices and an additional splash of water, then cover the skillet with a lid.",
-      "Steam for about 4 to 5 minutes until the zucchini is tender and the chicken is fully cooked through.",
-      "Remove from heat and serve immediately."
-    ],
-    "allergies": [],
-    "diabetes": true,
-    "hypertension": true,
-    "carb_limit": 45,
-    "sodium_limit": 600,
-    "sugar_limit": 10
-  },
-  {
-    "test_case_id": "TC15",
-    "method": "rag_assisted",
-    "recipe_name": "Skillet Chicken with Zucchini and Onion",
-    "ingredients": [
-      {
-        "name": "chicken",
-        "quantity_g": 150,
-        "display_quantity": "150 g"
-      },
-      {
-        "name": "zucchini",
-        "quantity_g": 120,
-        "display_quantity": "1 small (120 g)"
-      },
-      {
-        "name": "onion",
-        "quantity_g": 50,
-        "display_quantity": "1/2 small (50 g)"
-      }
-    ],
-    "steps": [
-      "Cut the raw chicken into bite-sized cubes.",
-      "Wash and slice the zucchini into half-moons, and dice the onion.",
-      "Warm a nonstick pan over medium heat and add 2 to 3 tablespoons of water to prevent sticking.",
-      "Add the diced onion and sauté for 2 to 3 minutes until softened and translucent, adding small splashes of water if needed.",
-      "Add the chicken cubes and cook for 5 to 6 minutes, stirring frequently, until lightly browned on all sides.",
-      "Stir in the sliced zucchini and cook for another 3 to 4 minutes until the zucchini is tender-crisp and the chicken is thoroughly cooked through to an internal temperature of 165°F (74°C).",
-      "Transfer to a plate and serve immediately."
-    ],
-    "allergies": [],
-    "diabetes": true,
-    "hypertension": true,
-    "carb_limit": 45,
-    "sodium_limit": 600,
-    "sugar_limit": 10
-  },
-  {
-    "test_case_id": "TC16",
-    "method": "prompt_only",
-    "recipe_name": "Banana Milk Drink",
-    "ingredients": [
-      {
-        "name": "banana",
-        "quantity_g": 118,
-        "display_quantity": "1 medium banana"
-      },
-      {
-        "name": "milk",
-        "quantity_g": 244,
-        "display_quantity": "1 cup"
-      }
-    ],
-    "steps": [
-      "Peel the banana and break or slice it into smaller pieces.",
-      "Place the banana pieces and milk into a blender.",
-      "Blend on high until completely smooth and frothy.",
-      "Pour into a glass and serve immediately."
-    ],
-    "allergies": [
-      "egg"
-    ],
-    "diabetes": false,
-    "hypertension": true,
-    "carb_limit": null,
-    "sodium_limit": 600,
-    "sugar_limit": 10
-  },
-  {
-    "test_case_id": "TC16",
-    "method": "rag_assisted",
-    "recipe_name": "Banana Milk Smoothie",
-    "ingredients": [
-      {
-        "name": "banana",
-        "quantity_g": 118,
-        "display_quantity": "1 medium banana"
-      },
-      {
-        "name": "milk",
-        "quantity_g": 244,
-        "display_quantity": "1 cup"
-      }
-    ],
-    "steps": [
-      "Peel the banana and break or slice it into chunks.",
-      "Place the banana chunks and milk into a blender.",
-      "Blend on high speed until completely smooth and frothy.",
-      "Pour into a glass and serve immediately."
-    ],
-    "allergies": [
-      "egg"
-    ],
-    "diabetes": false,
-    "hypertension": true,
-    "carb_limit": null,
-    "sodium_limit": 600,
-    "sugar_limit": 10
-  },
-  {
-    "test_case_id": "TC17",
-    "method": "prompt_only",
-    "recipe_name": "Simple Chickpea and Cucumber Salad",
-    "ingredients": [
-      {
-        "name": "chickpeas",
-        "quantity_g": 50,
-        "display_quantity": "1/4 cup dry"
-      },
-      {
-        "name": "cucumber",
-        "quantity_g": 100,
-        "display_quantity": "1/2 medium cucumber"
-      },
-      {
-        "name": "olive oil",
-        "quantity_g": 10,
-        "display_quantity": "2 tsp"
-      }
-    ],
-    "steps": [
-      "Soak the dry chickpeas in water for several hours or overnight, then boil in fresh water until tender (about 45 to 60 minutes) and drain thoroughly.",
-      "Wash and dice the cucumber into bite-sized pieces.",
-      "In a small bowl, combine the cooked chickpeas and diced cucumber.",
-      "Drizzle with olive oil, toss gently until evenly coated, and serve."
-    ],
-    "allergies": [
-      "banana"
-    ],
-    "diabetes": false,
-    "hypertension": false,
-    "carb_limit": null,
-    "sodium_limit": null,
-    "sugar_limit": 10
-  },
-  {
-    "test_case_id": "TC17",
-    "method": "rag_assisted",
-    "recipe_name": "Cucumber and Chickpea Salad",
-    "ingredients": [
-      {
-        "name": "chickpeas",
-        "quantity_g": 50,
-        "display_quantity": "1/4 cup (dry)"
-      },
-      {
-        "name": "cucumber",
-        "quantity_g": 100,
-        "display_quantity": "1/2 medium cucumber"
-      },
-      {
-        "name": "olive oil",
-        "quantity_g": 9,
-        "display_quantity": "2 tsp"
-      }
-    ],
-    "steps": [
-      "Rinse the dry chickpeas thoroughly and soak them in water overnight.",
-      "Drain the chickpeas, place them in a pot with fresh water, bring to a boil, and simmer until tender (about 45 to 60 minutes), then drain and let cool.",
-      "Dice the cucumber into small bite-sized pieces.",
-      "In a mixing bowl, combine the cooked chickpeas and diced cucumber.",
-      "Drizzle with olive oil, toss gently until well combined, and serve."
-    ],
-    "allergies": [
-      "banana"
-    ],
-    "diabetes": false,
-    "hypertension": false,
-    "carb_limit": null,
-    "sodium_limit": null,
-    "sugar_limit": 10
-  },
-  {
-    "test_case_id": "TC18",
-    "method": "prompt_only",
-    "recipe_name": "Pan-Simmered Ground Meat with Tomato and Onion",
-    "ingredients": [
-      {
-        "name": "ground meat",
-        "quantity_g": 150,
-        "display_quantity": "150 g"
-      },
-      {
-        "name": "onion",
-        "quantity_g": 60,
-        "display_quantity": "1/2 medium onion (60 g)"
-      },
-      {
-        "name": "tomato",
-        "quantity_g": 125,
-        "display_quantity": "1 medium tomato (125 g)"
-      }
-    ],
-    "steps": [
-      "Finely dice the onion and chop the tomato into small pieces.",
-      "Warm a non-stick pan over medium heat and add the ground meat.",
-      "Cook the ground meat until browned, breaking it into small crumbles and allowing its natural fat to render.",
-      "Add the diced onion to the skillet and cook in the rendered fat for 3 to 4 minutes until softened and fragrant.",
-      "Add the chopped tomato to the pan, stirring to combine.",
-      "Lower the heat, cover the skillet, and simmer for 10 to 12 minutes until the tomatoes break down into a thick sauce and the meat is fully cooked.",
-      "Remove from the heat and serve immediately."
-    ],
-    "allergies": [],
-    "diabetes": false,
-    "hypertension": false,
-    "carb_limit": null,
-    "sodium_limit": null,
-    "sugar_limit": 10
-  },
-  {
-    "test_case_id": "TC18",
-    "method": "rag_assisted",
-    "recipe_name": "Savory Tomato Onion Ground Meat Skillet",
-    "ingredients": [
-      {
-        "name": "ground meat",
-        "quantity_g": 150,
-        "display_quantity": "150 g"
-      },
-      {
-        "name": "onion",
-        "quantity_g": 60,
-        "display_quantity": "1/2 small onion, chopped"
-      },
-      {
-        "name": "tomato",
-        "quantity_g": 120,
-        "display_quantity": "1 medium tomato, diced"
-      }
-    ],
-    "steps": [
-      "Heat a non-stick pan over medium heat.",
-      "Add the ground meat and chopped onion to the pan, cooking until the meat is browned and the onion becomes translucent.",
-      "Stir in the diced tomato and 2 tablespoons of water to prevent sticking.",
-      "Cover the pan, lower the heat to medium-low, and let simmer for 8 to 10 minutes until the tomatoes break down and form a light sauce.",
-      "Uncover, stir thoroughly to blend the pan juices, and serve warm."
-    ],
-    "allergies": [],
-    "diabetes": false,
-    "hypertension": false,
-    "carb_limit": null,
-    "sodium_limit": null,
-    "sugar_limit": 10
-  },
-  {
-    "test_case_id": "TC19",
-    "method": "prompt_only",
-    "recipe_name": "Steamed Rice with Eggplant and Bell Pepper",
-    "ingredients": [
-      {
-        "name": "rice",
-        "quantity_g": 35,
-        "display_quantity": "35 g uncooked"
-      },
-      {
-        "name": "eggplant",
-        "quantity_g": 100,
-        "display_quantity": "100 g diced"
-      },
-      {
-        "name": "bell pepper",
-        "quantity_g": 80,
-        "display_quantity": "80 g diced"
-      }
-    ],
-    "steps": [
-      "Rinse the raw rice thoroughly in fresh water.",
-      "Place the rice in a small saucepan with water and bring to a boil.",
-      "Dice the eggplant and bell pepper into bite-sized pieces.",
-      "Add the diced eggplant and bell pepper to the pot, cover, and reduce heat to low.",
-      "Simmer until the rice is tender, all water is absorbed, and the vegetables are soft.",
-      "Serve immediately."
+      "Wash and chop the zucchini into small pieces.",
+      "Place a pan over medium heat and add the ground meat, cooking until fully browned.",
+      "Add the zucchini to the pan with the ground meat and sauté until tender.",
+      "Serve warm for a single serving."
     ],
     "allergies": [
       "egg",
@@ -1342,115 +1594,6 @@
     "diabetes": true,
     "hypertension": true,
     "carb_limit": 45,
-    "sodium_limit": 600,
-    "sugar_limit": 10
-  },
-  {
-    "test_case_id": "TC19",
-    "method": "rag_assisted",
-    "recipe_name": "Steamed Rice with Eggplant and Bell Pepper",
-    "ingredients": [
-      {
-        "name": "rice",
-        "quantity_g": 40,
-        "display_quantity": "40 g (approx. 3 tbsp uncooked)"
-      },
-      {
-        "name": "eggplant",
-        "quantity_g": 100,
-        "display_quantity": "1/2 small eggplant (approx. 100 g)"
-      },
-      {
-        "name": "bell pepper",
-        "quantity_g": 70,
-        "display_quantity": "1/2 medium bell pepper (approx. 70 g)"
-      }
-    ],
-    "steps": [
-      "Rinse the rice thoroughly under cold running water.",
-      "Place the rice in a small pot with about 100 ml of water, bring to a boil, then reduce heat to low, cover, and simmer for about 15 minutes until tender.",
-      "While the rice cooks, dice the eggplant and bell pepper into bite-sized pieces.",
-      "Steam the diced eggplant and bell pepper in a steamer basket over boiling water for 8 to 10 minutes, or simmer them in a small splash of water in a covered pan until soft and tender.",
-      "Transfer the cooked rice to a serving bowl, top with the steamed eggplant and bell pepper, and serve warm."
-    ],
-    "allergies": [
-      "egg",
-      "banana"
-    ],
-    "diabetes": true,
-    "hypertension": true,
-    "carb_limit": 45,
-    "sodium_limit": 600,
-    "sugar_limit": 10
-  },
-  {
-    "test_case_id": "TC20",
-    "method": "prompt_only",
-    "recipe_name": "Simple Tomato and Parsley Fusilli",
-    "ingredients": [
-      {
-        "name": "fusilli pasta",
-        "quantity_g": 75,
-        "display_quantity": "75 g"
-      },
-      {
-        "name": "tomato paste",
-        "quantity_g": 32,
-        "display_quantity": "2 tbsp"
-      },
-      {
-        "name": "parsley",
-        "quantity_g": 5,
-        "display_quantity": "2 tbsp chopped"
-      }
-    ],
-    "steps": [
-      "Bring a pot of unsalted water to a boil.",
-      "Add the fusilli pasta and cook until al dente, reserving 2 to 3 tablespoons of the pasta cooking water before draining.",
-      "Drain the pasta and return it to the warm pot.",
-      "Stir the tomato paste and reserved cooking water into the warm fusilli until an even sauce coats the pasta.",
-      "Finely chop the parsley and fold it into the pasta just before serving."
-    ],
-    "allergies": [],
-    "diabetes": false,
-    "hypertension": true,
-    "carb_limit": null,
-    "sodium_limit": 600,
-    "sugar_limit": 10
-  },
-  {
-    "test_case_id": "TC20",
-    "method": "rag_assisted",
-    "recipe_name": "Simple Tomato and Parsley Fusilli",
-    "ingredients": [
-      {
-        "name": "fusilli pasta",
-        "quantity_g": 75,
-        "display_quantity": "75 g (approx. 3/4 cup dry)"
-      },
-      {
-        "name": "tomato paste",
-        "quantity_g": 30,
-        "display_quantity": "2 tbsp"
-      },
-      {
-        "name": "parsley",
-        "quantity_g": 5,
-        "display_quantity": "1 tbsp finely chopped"
-      }
-    ],
-    "steps": [
-      "Bring a pot of plain water to a boil.",
-      "Add the fusilli pasta and cook until tender, about 9 to 11 minutes.",
-      "Reserve 2 tablespoons of the starchy cooking water, then drain the pasta.",
-      "Finely chop the fresh parsley.",
-      "Return the drained pasta to the warm pot over low heat, add the tomato paste and reserved cooking water, and stir until a smooth sauce coats the pasta.",
-      "Toss in the chopped parsley and serve immediately."
-    ],
-    "allergies": [],
-    "diabetes": false,
-    "hypertension": true,
-    "carb_limit": null,
     "sodium_limit": 600,
     "sugar_limit": 10
   }
